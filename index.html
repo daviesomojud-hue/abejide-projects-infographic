@@ -35,15 +35,15 @@
   .wrap{width:min(1180px,92%);margin-inline:auto}
   section{padding:clamp(44px,7vw,88px) 0}
 
-  /* ---------- HERO (APC GRADIENT: GREEN -> SKY BLUE -> ACCENT RED) ---------- */
+  /* ---------- HERO (RICH APC BLUE GRADIENT) ---------- */
   .hero{
     position:relative;color:#fff;text-align:center;overflow:hidden;
     background:
-      linear-gradient(135deg, var(--apc-green) 0%, #00936e 40%, var(--apc-blue) 85%, #0088c4 100%);
+      linear-gradient(135deg, #0077b6 0%, var(--apc-blue) 50%, #0093d0 100%);
   }
   .hero::before{
     content:"";position:absolute;inset:0;
-    background:radial-gradient(circle at 80% 20%, rgba(227,27,35,.22), transparent 50%);
+    background:radial-gradient(circle at 80% 20%, rgba(0,135,81,.25), transparent 60%);
     pointer-events:none;
   }
   .hero::after{
