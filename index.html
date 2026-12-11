@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects of Rt. Hon. Leke Abejide — Yagba Federal Constituency</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#0a6b34; --green-d:#064a24; --green-l:#0e8a44;
+    --gold:#f2b705; --gold-d:#c99700; --cream:#fbf7ec;
+    --ink:#16241b; --muted:#5d6f63; --line:#e4ddca; --white:#fff;
+    --shadow:0 10px 30px rgba(6,74,36,.10); --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Montserrat",sans-serif;
+    color:var(--ink); background:var(--cream); line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%}
+  .wrap{width:min(1180px,92%);margin-inline:auto}
+  section{padding:clamp(44px,7vw,88px) 0}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;color:#fff;text-align:center;overflow:hidden;
+    background:
+      radial-gradient(1200px 500px at 50% -10%, rgba(242,183,5,.28), transparent 60%),
+      linear-gradient(160deg,var(--green-d),var(--green) 55%,var(--green-l));
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto 0 0 0;height:60px;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60 L0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 L1200 60Z' fill='%23fbf7ec'/%3E%3C/svg%3E") no-repeat bottom/cover;
+  }
+  .hero .wrap{padding:clamp(52px,9vw,96px) 0 clamp(72px,10vw,120px)}
+  .eyebrow{
+    display:inline-block;letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;
+    font-weight:700;color:var(--gold);background:rgba(255,255,255,.08);
+    border:1px solid rgba(242,183,5,.5);padding:7px 16px;border-radius:999px;margin-bottom:20px;
+  }
+  .hero h1{font-size:clamp(2rem,5.4vw,3.5rem);line-height:1.1;font-weight:800;letter-spacing:-.01em}
+  .hero h1 .accent{color:var(--gold)}
+  .hero p.sub{
+    max-width:640px;margin:18px auto 0;font-size:clamp(1rem,2.4vw,1.15rem);color:#eaf3ec;font-weight:400;
+  }
+  .hero .badge-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  .hero .badge{
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+    padding:9px 16px;border-radius:999px;font-weight:600;font-size:.85rem;backdrop-filter:blur(4px);
+  }
+
+  /* ---------- STATS ---------- */
+  .stats{margin-top:-44px;position:relative;z-index:2}
+  .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .stat{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 18px;text-align:center;box-shadow:var(--shadow);
+  }
+  .stat .num{font-size:clamp(1.9rem,4.5vw,2.7rem);font-weight:800;color:var(--green);line-height:1}
+  .stat .num small{font-size:.5em;color:var(--gold-d);font-weight:800}
+  .stat .lbl{margin-top:8px;font-size:.8rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+
+  /* ---------- SECTION HEAD ---------- */
+  .shead{text-align:center;max-width:720px;margin:0 auto clamp(28px,5vw,48px)}
+  .shead .kicker{color:var(--gold-d);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+  .shead h2{font-size:clamp(1.7rem,4vw,2.5rem);color:var(--green-d);margin-top:8px;line-height:1.15;font-weight:800}
+  .shead p{color:var(--muted);margin-top:12px;font-weight:500}
+
+  /* ---------- INFOGRAPHIC CHART BANNER ---------- */
+  .chart-banner{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:32px;box-shadow:var(--shadow);margin-bottom:48px;
+  }
+  .chart-banner h3{font-size:1.1rem;color:var(--green-d);font-weight:700;margin-bottom:20px;text-align:center}
+  .chart-bars{display:grid;gap:14px}
+  .c-row{display:grid;grid-template-columns:180px 1fr 45px;align-items:center;gap:14px;font-size:.9rem;font-weight:600}
+  @media(max-width:700px){.c-row{grid-template-columns:120px 1fr 35px;font-size:.8rem}}
+  .c-label{color:var(--ink)}
+  .c-track{background:#f0ebd8;height:14px;border-radius:999px;overflow:hidden;position:relative}
+  .c-fill{background:linear-gradient(90deg,var(--green),var(--green-l));height:100%;border-radius:999px;transition:width 1s ease}
+  .c-val{text-align:right;color:var(--green-d);font-weight:700}
+
+  /* ---------- CATEGORY CARDS ---------- */
+  .cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .cat{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+    border-top:4px solid var(--green-l);
+  }
+  .cat .ico{
+    width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+    background:linear-gradient(140deg,var(--green),var(--green-l));color:#fff;margin-bottom:16px;
+  }
+  .cat .ico svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .cat h3{font-size:1.15rem;color:var(--green-d);font-weight:700}
+  .cat .count{font-size:.78rem;font-weight:700;color:var(--gold-d);text-transform:uppercase;letter-spacing:.05em;margin-top:2px}
+  .cat ul{list-style:none;margin-top:14px;display:grid;gap:10px}
+  .cat li{position:relative;padding-left:22px;font-size:.9rem;color:#33413a;font-weight:500}
+  .cat li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:3px;background:var(--gold)}
+
+  /* ---------- GALLERY (BALANCED 4-COL) ---------- */
+  .gallery{background:linear-gradient(180deg,#fff, #f4efe1)}
+  .g-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  figure.g-card{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    box-shadow:0 6px 18px rgba(6,74,36,.08);display:flex;flex-direction:column;
+  }
+  figure.g-card .ph{aspect-ratio:4/3;overflow:hidden;background:#ddd}
+  figure.g-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  figure.g-card:hover img{transform:scale(1.05)}
+  figure.g-card figcaption{padding:14px;font-size:.85rem;font-weight:600;color:var(--green-d);display:flex;gap:8px;align-items:flex-start}
+  figure.g-card figcaption .dot{color:var(--gold-d);font-weight:800;flex:none}
+  .g-wide{grid-column:span 2}
+  .g-wide .ph{aspect-ratio:16/9}
+
+  /* ---------- FULL LIST ---------- */
+  .full{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 28px}
+  .full .row{display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+  .full .n{flex:none;width:30px;height:30px;border-radius:8px;background:var(--green);color:#fff;
+    font-weight:700;font-size:.82rem;display:grid;place-items:center}
+  .full .t{font-size:.9rem;color:#33413a;font-weight:500}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--green-d);color:#dcebe0;text-align:center;padding:48px 0}
+  footer .fmark{font-weight:800;color:#fff;font-size:1.15rem;letter-spacing:.02em}
+  footer .fmark span{color:var(--gold)}
+  footer p{margin-top:10px;font-size:.9rem;color:#a9c6b3;font-weight:500}
+  footer .tags{margin-top:16px;color:var(--gold);font-weight:700;font-size:.9rem}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:1024px){
+    .cat-grid{grid-template-columns:repeat(2,1fr)}
+    .g-grid{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (max-width:768px){
+    .stat-grid{grid-template-columns:repeat(2,1fr)}
+    .cat-grid{grid-template-columns:1fr}
+    .g-grid{grid-template-columns:repeat(2,1fr)}
+    .g-wide{grid-column:span 2}
+    .full{grid-template-columns:1fr}
+  }
+  @media (max-width:480px){
+    .g-grid{grid-template-columns:1fr}
+    .g-wide{grid-column:span 1}
+    .stat-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Yagba Federal Constituency · Kogi State</span>
+    <h1>55 Projects of<br><span class="accent">Rt. Hon. Leke Abejide</span></h1>
+    <p class="sub">A record of service to Yagbaland — roads, schools, water, health, security and empowerment delivered across the constituency.</p>
+    <div class="badge-row">
+      <span class="badge">🏗️ Infrastructure</span>
+      <span class="badge">🎓 Education</span>
+      <span class="badge">💧 Water &amp; Power</span>
+      <span class="badge">🤝 Empowerment</span>
+    </div>
+  </div>
+</header>
+
+<!-- STATS -->
+<section class="stats" style="padding-top:0">
+  <div class="wrap">
+    <div class="stat-grid">
+      <div class="stat"><div class="num">55</div><div class="lbl">Projects delivered</div></div>
+      <div class="stat"><div class="num">71<small>×</small></div><div class="lbl">₦10M community grants</div></div>
+      <div class="stat"><div class="num">232</div><div class="lbl">Solar street lights</div></div>
+      <div class="stat"><div class="num">6,500<small>+</small></div><div class="lbl">Widows supported</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="themes">
+  <div class="wrap">
+    <div class="shead">
+      <div class="kicker">Organised by impact</div>
+      <h2>Where the projects reached</h2>
+      <p>The 55 projects grouped into the areas that changed daily life across Yagba.</p>
+    </div>
+
+    <!-- INFOGRAPHIC BAR CHART -->
+    <div class="chart-banner">
+      <h3>Project Distribution by Impact Sector</h3>
+      <div class="chart-bars">
+        <div class="c-row"><span class="c-label">Community &amp; Welfare</span><div class="c-track"><div class="c-fill" style="width:100%"></div></div><span class="c-val">7</span></div>
+        <div class="c-row"><span class="c-label">Roads &amp; Infrastructure</span><div class="c-track"><div class="c-fill" style="width:85.7%"></div></div><span class="c-val">6</span></div>
+        <div class="c-row"><span class="c-label">Education</span><div class="c-track"><div class="c-fill" style="width:85.7%"></div></div><span class="c-val">6</span></div>
+        <div class="c-row"><span class="c-label">Empowerment &amp; Wealth</span><div class="c-track"><div class="c-fill" style="width:85.7%"></div></div><span class="c-val">6</span></div>
+        <div class="c-row"><span class="c-label">Agriculture &amp; Food</span><div class="c-track"><div class="c-fill" style="width:85.7%"></div></div><span class="c-val">6</span></div>
+        <div class="c-row"><span class="c-label">Water &amp; Energy</span><div class="c-track"><div class="c-fill" style="width:71.4%"></div></div><span class="c-val">5</span></div>
+        <div class="c-row"><span class="c-label">Health</span><div class="c-track"><div class="c-fill" style="width:57.1%"></div></div><span class="c-val">4</span></div>
+        <div class="c-row"><span class="c-label">Security</span><div class="c-track"><div class="c-fill" style="width:57.1%"></div></div><span class="c-val">4</span></div>
+      </div>
+    </div>
+
+    <div class="cat-grid">
+
+      <div class="cat">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></div>
+        <div class="count">6 projects</div>
+        <h3>Roads &amp; Infrastructure</h3>
+        <ul>
+          <li>57.2km Igbagun–Ijowa–Isanlu road (ongoing)</li>
+          <li>Ilagba–Isanlu federal road rehabilitation</li>
+          <li>Omuo–Igbagun &amp; Igbagun–Ife–Olukotun roads</li>
+          <li>Oke Ere–Akata bridge reconstruction</li>
+          <li>Kajola–Obada &amp; Isanlu Township roads</li>
+          <li>Earth-moving equipment for rural roads</li>
+        </ul>
+      </div>
+
+      <div class="cat">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5zM6 12v5c0 1 3 3 6 3s6-2 6-3v-5"/></svg></div>
+        <div class="count">6 projects</div>
+        <h3>Education</h3>
+        <ul>
+          <li>WAEC fees paid for all schools (4 sessions)</li>
+          <li>300-capacity ICT centre, Isanlu</li>
+          <li>Six blocks of classrooms built</li>
+          <li>Modern tables &amp; chairs in 22 schools</li>
+          <li>Textbooks &amp; instructional materials</li>
+          <li>20 indigent students sponsored for MBA</li>
+        </ul>
+      </div>
+
+      <div class="cat">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-7-10a4 4 0 017-2.65A4 4 0 0119 11c0 5.65-7 10-7 10z"/></svg></div>
+        <div class="count">4 projects</div>
+        <h3>Health</h3>
+        <ul>
+          <li>Equipment to 5 General &amp; 1 Cottage Hospital</li>
+          <li>Antenatal &amp; child care (0–5 years)</li>
+          <li>Deworming for all children in Yagba</li>
+          <li>Sustained medical outreach</li>
+        </ul>
+      </div>
+
+      <div class="cat">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2s5 5 5 10a5 5 0 01-10 0c0-5 5-10 5-10zM12 22v-4"/></svg></div>
+        <div class="count">5 projects</div>
+        <h3>Water &amp; Energy</h3>
+        <ul>
+          <li>Solar motorised boreholes across Yagba</li>
+          <li>Boreholes at Itedo Irunda, Ayede Amuro, Akata Odo Ere, Itedo Ijowa</li>
+          <li>Solar borehole at Ademoara &amp; Oja Ope Market</li>
+          <li>Generators for Ofin &amp; Iye communities</li>
+          <li>232 solar street lights + rural electrification</li>
+        </ul>
+      </div>
+
+      <div class="cat">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M20 7h-9M14 17H5M17 3l3 4-3 4M7 13l-3 4 3 4"/></svg></div>
+        <div class="count">6 projects</div>
+        <h3>Empowerment &amp; Wealth</h3>
+        <ul>
+          <li>Sewing &amp; grinding machines, tricycles, motorcycles</li>
+          <li>₦100M non-interest loans for women</li>
+          <li>CBN loans facilitated for 350+ people</li>
+          <li>Training in piggery, fishery, poultry &amp; soap-making</li>
+          <li>Start-up funds for trainees</li>
+          <li>Cars, hairdryers &amp; mechanical tools</li>
+        </ul>
+      </div>
+
+      <div class="cat">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/></svg></div>
+        <div class="count">4 projects</div>
+        <h3>Security</h3>
+        <ul>
+          <li>Lion Squad launched — 55 local hunters</li>
+          <li>₦5.5M monthly for Lion Squad operatives</li>
+          <li>30 motorcycles &amp; 3 vehicles for the Squad</li>
+          <li>Support for security agencies across Yagba</li>
+        </ul>
+      </div>
+
+      <div class="cat">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 3h18v4H3zM5 7v13h14V7M9 12h6"/></svg></div>
+        <div class="count">6 projects</div>
+        <h3>Agriculture &amp; Food</h3>
+        <ul>
+          <li>Fertilizer &amp; improved seeds for farmers</li>
+          <li>Cashew, coconut &amp; palm seedlings</li>
+          <li>Foodstuffs to widows &amp; communities</li>
+          <li>Rural feeder &amp; farm roads opened</li>
+          <li>Oja Ope Market with shop outlets, Ere</li>
+        </ul>
+      </div>
+
+      <div class="cat">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+        <div class="count">7 projects</div>
+        <h3>Community &amp; Welfare</h3>
+        <ul>
+          <li>₦10M to each of 71 autonomous communities</li>
+          <li>300+ aides appointed with monthly salary</li>
+          <li>Donations via community associations</li>
+          <li>Relief items &amp; sustained student support</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY (ALL 20 PHOTOS WITH VERIFIED CAPTIONS, BALANCED 4-COL GRID) -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="shead">
+      <div class="kicker">From the field</div>
+      <h2>Projects in pictures (All 20 verified photos)</h2>
+    </div>
+    <div class="g-grid">
+      <figure class="g-card g-wide">
+        <div class="ph"><img src="img/1.jpg" alt="₦10M community grant presentation"></div>
+      </figure>
+      <figure class="g-card g-wide">
+        <div class="ph"><img src="img/2.jpg" alt="Presentation ceremony"></div>
+      </figure>
+      <figure class="g-card g-wide">
+        <div class="ph"><img src="img/3.jpg" alt="Asphalt road construction"></div>
+      </figure>
+      <figure class="g-card g-wide">
+        <div class="ph"><img src="img/4.jpg" alt="Solar borehole water tower"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/5.jpg" alt="Grant handover event"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/6.jpg" alt="Solar borehole water tank"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/7.jpg" alt="Empowerment motorcycles"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/8.jpg" alt="Solar borehole water tap"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/9.jpg" alt="Constituency road network"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/10.jpg" alt="Qlink motorcycles"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/11.jpg" alt="Security support logistics"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/12.jpg" alt="Rural feeder road grading"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/13.jpg" alt="Educational support materials"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/14.jpg" alt="ICT centre workstations"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/15.jpg" alt="Agricultural water pumps"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/16.jpg" alt="School classroom furniture"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/17.jpg" alt="Hospital equipment delivery"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/18.jpg" alt="Widows welfare support"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/19.jpg" alt="Township asphalt road"></div>
+      </figure>
+      <figure class="g-card">
+        <div class="ph"><img src="img/20.jpg" alt="Market infrastructure"></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- FULL LIST -->
+<section id="all">
+  <div class="wrap">
+    <div class="shead">
+      <div class="kicker">The complete record</div>
+      <h2>All 55 projects</h2>
+    </div>
+    <div class="full" id="fullList"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="fmark">LEKE ABEJIDE <span>FOUNDATION</span> · L.A.F</div>
+    <p>Yagba is honoured — service above self, delivered across the constituency.</p>
+    <div class="tags">#YagbaRises #LekeAbejide #ServiceToHumanity #AsiwajuOfYagbaland</div>
+  </div>
+</footer>
+
+<script>
+const projects = [
+"Distribution of sewing machines, grinding machines, tricycles and motorcycles (2019)",
+"Distribution of foodstuffs to widows across Yagba (2019)",
+"Payment of WAEC fees for all private & public schools with admin charges — 2018/19, 2019/20, 2020/21, 2022/23",
+"Distribution of food items & clothing to over 6,500 widows across Yagba (2020)",
+"Provision of solar motorised boreholes across Yagba",
+"Distribution of hospital equipment to 5 General Hospitals & 1 Cottage Hospital (2021)",
+"Distribution of SUV jeeps to all graded traditional rulers across Yagba",
+"Facilitated construction of Omuo–Igbagun road and Igbagun–Ife–Olukotun road",
+"Distribution of fertilizer & improved seeds to farmers to boost productivity",
+"Distribution of textbooks to primary & secondary schools across Yagba",
+"Entrepreneurial training of youths in piggery, fishery & poultry (NDE) with start-up funds",
+"Distribution of food items, clothing & relief items to widows (2021)",
+"Rehabilitation of Ilagba–Isanlu Federal Road & rural roads",
+"Purchase of earth-moving equipment for rural road rehabilitation",
+"Rehabilitation & reconstruction of Oke Ere–Akata bridge",
+"Training of 140+ individuals in soap making (NDE) with start-up funds",
+"Facilitated CBN loans for at least 350 individuals from Yagba",
+"Building & construction of classrooms in selected schools",
+"Distribution of modern tables & chairs in 22 selected schools",
+"Distribution of motorcycles to selected constituents",
+"Monetary donations to communities through community associations",
+"Appointed over 300 aides in Yagba with monthly salary",
+"Rural electrification & solar street lights in selected communities",
+"Construction of solar motorised borehole at Ademoara community",
+"Donation of generators to Ofin & Iye communities to power their boreholes",
+"Construction of 300-capacity ICT centre in Isanlu",
+"Health & medical care for pregnant women and children aged 0–5",
+"Deworming programme for all children across Yagba",
+"Opening & maintenance of rural feeder and farm roads",
+"Distribution of instructional materials to primary school pupils",
+"Distribution of cashew, coconut & palm-tree seedlings to farmers",
+"Empowerment of women with start-up business funds",
+"Non-interest loans for women's small businesses worth ₦100M",
+"Rehabilitation & grading of Ilafin road with 1km drainage control",
+"Distribution of food items across the 34 polling units in Yagba",
+"Construction of Kajola–Obada road, Makutu, with street lights & erosion control",
+"Ongoing construction of 57.2km Igbagun to Ijowa–Isanlu road with erosion control",
+"Construction of Isanlu Town Hall township road with drainage",
+"Empowerment: motorcycles, grinding/sewing machines, food, cars, tricycles, tools (2024)",
+"Construction of six blocks of classrooms in selected schools",
+"Distribution of 232 solar street lights across Yagba",
+"Solar motorised boreholes at Itedo Irunda, Ayede Amuro, Akata Odo Ere & Itedo Ijowa",
+"Sustained support for student unions",
+"Distribution of food items across Yagba",
+"Support for security agencies across Yagba",
+"Launched the Lion Squad — 55 local hunters paid ₦100K monthly (₦5.5M/month)",
+"Distribution of 30 motorcycles & 3 security vehicles to the Lion Squad",
+"Sponsored 20 indigent students for advanced MBA study",
+"Facilitated employment for constituents",
+"Donation of transformers to communities in Yagba",
+"Distribution of fertilizer to farmers across Yagba",
+"Distributed ₦10M each to 71 autonomous communities across Yagba",
+"Construction of Oja Ope Market with shop outlets at Ere, Yagba West",
+"Provision of solar motorised borehole at Oja Ope Market, Ere",
+"Construction of 1km road & drainage for erosion control at Oja Ope Market road, Odo Ere"
+];
+const box=document.getElementById('fullList');
+box.innerHTML=projects.map((p,i)=>`<div class="row"><span class="n">${i+1}</span><span class="t">${p}</span></div>`).join('');
+</script>
+</body>
+</html>
